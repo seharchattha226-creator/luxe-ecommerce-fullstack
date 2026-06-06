@@ -1,0 +1,37 @@
+[
+  {
+    "id": "footwear",
+    "name": "Footwear",
+    "description": "Performance and lifestyle shoes",
+    "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600&q=80",
+    "productCount": 2
+  },
+  {
+    "id": "apparel",
+    "name": "Apparel",
+    "description": "Essential wardrobe pieces",
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&q=80",
+    "productCount": 3
+  },
+  {
+    "id": "electronics",
+    "name": "Electronics",
+    "description": "Premium tech accessories",
+    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600&q=80",
+    "productCount": 2
+  },
+  {
+    "id": "home",
+    "name": "Home",
+    "description": "Curated living essentials",
+    "image": "https://images.unsplash.com/photo-1616046229474-9901c5536a45?w=600&q=80",
+    "productCount": 3
+  },
+  {
+    "id": "accessories",
+    "name": "Accessories",
+    "description": "Finishing touches",
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600&q=80",
+    "productCount": 2
+  }
+]

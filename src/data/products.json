@@ -1,0 +1,255 @@
+[
+  {
+    "id": "p1",
+    "name": "Air Runner Pro",
+    "slug": "air-runner-pro",
+    "description": "Ultra-lightweight performance sneakers engineered for all-day comfort. Breathable mesh upper with responsive foam cushioning.",
+    "price": 189,
+    "originalPrice": 229,
+    "category": "footwear",
+    "tags": ["featured", "new"],
+    "rating": 4.8,
+    "reviews": 324,
+    "colors": ["Black", "White", "Navy"],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0f40c9a4c152?w=800&q=80",
+      "https://images.unsplash.com/photo-1605348532760-6753122032b7?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true
+  },
+  {
+    "id": "p2",
+    "name": "Minimal Leather Jacket",
+    "slug": "minimal-leather-jacket",
+    "description": "Premium full-grain leather jacket with clean lines and a tailored fit. Timeless design for every season.",
+    "price": 449,
+    "originalPrice": null,
+    "category": "apparel",
+    "tags": ["featured"],
+    "rating": 4.9,
+    "reviews": 156,
+    "colors": ["Black", "Brown"],
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=80",
+      "https://images.unsplash.com/photo-1521223260155-4c7d0c9c3b0e?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "p3",
+    "name": "Studio Wireless Headphones",
+    "slug": "studio-wireless-headphones",
+    "description": "Active noise cancellation with studio-quality sound. 40-hour battery life and premium memory foam ear cushions.",
+    "price": 349,
+    "originalPrice": 399,
+    "category": "electronics",
+    "tags": ["featured", "new"],
+    "rating": 4.7,
+    "reviews": 892,
+    "colors": ["Black", "Silver", "Sand"],
+    "sizes": ["One Size"],
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+      "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true
+  },
+  {
+    "id": "p4",
+    "name": "Ceramic Pour-Over Set",
+    "slug": "ceramic-pour-over-set",
+    "description": "Handcrafted ceramic dripper and carafe set for the perfect morning ritual. Microwave and dishwasher safe.",
+    "price": 78,
+    "originalPrice": null,
+    "category": "home",
+    "tags": ["new"],
+    "rating": 4.6,
+    "reviews": 89,
+    "colors": ["White", "Sage"],
+    "sizes": ["One Size"],
+    "images": [
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80",
+      "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "p5",
+    "name": "Essential Cotton Tee",
+    "slug": "essential-cotton-tee",
+    "description": "Supima cotton crew neck with a relaxed fit. Pre-shrunk and garment-dyed for lasting softness.",
+    "price": 45,
+    "originalPrice": null,
+    "category": "apparel",
+    "tags": [],
+    "rating": 4.5,
+    "reviews": 567,
+    "colors": ["White", "Black", "Stone", "Navy"],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+      "https://images.unsplash.com/photo-1583743814966-6a5ac09a6d6f?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "p6",
+    "name": "Horizon Smartwatch",
+    "slug": "horizon-smartwatch",
+    "description": "Sleek titanium case with AMOLED display. Health tracking, GPS, and 7-day battery in a refined package.",
+    "price": 299,
+    "originalPrice": 349,
+    "category": "electronics",
+    "tags": ["featured"],
+    "rating": 4.6,
+    "reviews": 412,
+    "colors": ["Black", "Gold"],
+    "sizes": ["40mm", "44mm"],
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+      "https://images.unsplash.com/photo-1579586337278-3befd96fd17a?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "p7",
+    "name": "Merino Wool Sweater",
+    "slug": "merino-wool-sweater",
+    "description": "Fine-gauge merino wool with a classic crew neck. Naturally temperature-regulating and odor-resistant.",
+    "price": 128,
+    "originalPrice": null,
+    "category": "apparel",
+    "tags": ["new"],
+    "rating": 4.8,
+    "reviews": 203,
+    "colors": ["Charcoal", "Camel", "Forest"],
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "p8",
+    "name": "Urban Backpack",
+    "slug": "urban-backpack",
+    "description": "Water-resistant recycled nylon with padded laptop sleeve. Minimal design meets maximum functionality.",
+    "price": 165,
+    "originalPrice": 195,
+    "category": "accessories",
+    "tags": [],
+    "rating": 4.7,
+    "reviews": 278,
+    "colors": ["Black", "Olive"],
+    "sizes": ["One Size"],
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80",
+      "https://images.unsplash.com/photo-1622560480605-83d3fbd5a5d6?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "p9",
+    "name": "Sculpt Floor Lamp",
+    "slug": "sculpt-floor-lamp",
+    "description": "Architectural floor lamp with dimmable LED and warm ambient glow. Brushed brass and linen shade.",
+    "price": 320,
+    "originalPrice": null,
+    "category": "home",
+    "tags": ["featured"],
+    "rating": 4.9,
+    "reviews": 67,
+    "colors": ["Brass", "Matte Black"],
+    "sizes": ["One Size"],
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "p10",
+    "name": "Classic Aviator Sunglasses",
+    "slug": "classic-aviator-sunglasses",
+    "description": "Polarized lenses with titanium frames. UV400 protection in a timeless silhouette.",
+    "price": 195,
+    "originalPrice": null,
+    "category": "accessories",
+    "tags": ["new"],
+    "rating": 4.6,
+    "reviews": 145,
+    "colors": ["Gold", "Silver", "Black"],
+    "sizes": ["One Size"],
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=80",
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "p11",
+    "name": "Trail Runner X",
+    "slug": "trail-runner-x",
+    "description": "Aggressive grip outsole with rock plate protection. Built for trail and urban exploration alike.",
+    "price": 175,
+    "originalPrice": 210,
+    "category": "footwear",
+    "tags": [],
+    "rating": 4.5,
+    "reviews": 198,
+    "colors": ["Grey/Orange", "Black/Green"],
+    "sizes": ["7", "8", "9", "10", "11"],
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "p12",
+    "name": "Linen Lounge Chair",
+    "slug": "linen-lounge-chair",
+    "description": "Solid oak frame with removable linen cushion. Scandinavian-inspired comfort for modern living.",
+    "price": 580,
+    "originalPrice": null,
+    "category": "home",
+    "tags": [],
+    "rating": 4.8,
+    "reviews": 42,
+    "colors": ["Natural", "Walnut"],
+    "sizes": ["One Size"],
+    "images": [
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
+      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=800&q=80"
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false
+  }
+]

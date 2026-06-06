@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-editorial: "Playfair Display", Georgia, serif;
+  
+  /* Modern Luxury Palette */
+  --color-luxe-cream: #FDFCFB;     /* Main background - Off white */
+  --color-luxe-beige: #F5F2ED;     /* Surface background */
+  --color-luxe-charcoal: #1A1A1A;  /* Main text */
+  --color-luxe-gray: #666666;      /* Muted text */
+  --color-luxe-gold: #C5A059;      /* Primary Accent */
+  --color-luxe-gold-dark: #A68546;
+  --color-luxe-border: #E5E1DA;
+  
+  --color-brand: var(--color-luxe-charcoal);
+  --color-accent: var(--color-luxe-gold);
+  --color-surface: #FFFFFF;
+  --color-border: var(--color-luxe-border);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    @apply font-sans antialiased bg-[#FDFCFB] text-[#1A1A1A] transition-colors duration-500;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .dark body {
+    @apply bg-[#0D0D0D] text-[#FDFCFB];
+  }
+
+  ::selection {
+    @apply bg-[#C5A059] text-white;
+  }
+}
+
+@layer utilities {
+  .font-display { font-family: var(--font-display); }
+  .font-editorial { font-family: var(--font-editorial); }
+  .text-balance { text-wrap: balance; }
+
+  /* Professional Surfaces */
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-sm;
+  }
+
+  html.dark .glass {
+    @apply bg-black/70 border-white/10 shadow-none;
+  }
+
+  .premium-card {
+    @apply bg-white dark:bg-[#141414] border border-[#E5E1DA] dark:border-[#2A2A2A] rounded-2xl overflow-hidden transition-all duration-500;
+    box-shadow: 0 10px 30px -10px rgba(0,0,0,0.04);
+  }
+
+  .premium-card:hover {
+    @apply border-[#C5A059]/30 -translate-y-1.5;
+    box-shadow: 0 20px 40px -15px rgba(0,0,0,0.1);
+  }
+
+  /* Professional Typography */
+  .premium-heading {
+    @apply font-editorial text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight leading-[1.15] text-[#1A1A1A] dark:text-white;
+  }
+
+  .premium-eyebrow {
+    @apply font-display text-[11px] uppercase tracking-[0.35em] font-bold text-[#C5A059];
+  }
+
+  .premium-subtitle {
+    @apply mt-6 text-[17px] text-[#666666] dark:text-[#A1A1A1] max-w-xl leading-relaxed font-medium;
+  }
+
+  /* Section Styling */
+  .section-padding {
+    @apply py-24 sm:py-32 lg:py-40;
+  }
+
+  /* Cinematic Elements */
+  .cinematic-hero {
+    @apply relative min-h-screen flex items-center overflow-hidden bg-[#0A0A0A];
+    perspective: 1400px;
+  }
+
+  .cinematic-hero-bg {
+    @apply absolute inset-0 z-0 pointer-events-none;
+  }
+
+  .cinematic-hero-grid {
+    @apply absolute inset-0 z-[1] opacity-20 pointer-events-none;
+    background-image: 
+      linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 4rem 4rem;
+    mask-image: radial-gradient(circle at center, black, transparent 80%);
+  }
+
+  .cinematic-hero-orb {
+    @apply absolute rounded-full blur-[120px] pointer-events-none opacity-40;
+    background: radial-gradient(circle at center, #C5A059, transparent 70%);
+  }
+
+  .cinematic-hero-orb-cool {
+    background: radial-gradient(circle at center, #4A5568, transparent 70%);
+  }
+
+  .cinematic-hero-fade {
+    @apply absolute inset-0 z-[2] pointer-events-none;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, transparent 50%, rgba(10,10,10,0.8) 100%);
+  }
+
+  .cinematic-hero-content {
+    @apply relative z-[4] pointer-events-auto;
+  }
+
+  .cinematic-grain {
+    @apply pointer-events-none absolute inset-0 z-[10] opacity-[0.03] mix-blend-overlay;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .glass-dark {
+    @apply bg-black/40 backdrop-blur-xl border border-white/10 shadow-2xl;
+  }
+
+  /* Utility classes for consistency */
+  .btn-luxury {
+    @apply inline-flex items-center justify-center gap-3 px-10 py-4.5 rounded-full text-[11px] font-bold uppercase tracking-[0.2em] transition-all duration-500;
+  }
+
+  .btn-luxury-primary {
+    @apply bg-[#1A1A1A] text-white hover:bg-[#C5A059] shadow-lg shadow-black/5;
+  }
+
+  .btn-luxury-outline {
+    @apply border border-[#E5E1DA] text-[#1A1A1A] hover:border-[#1A1A1A] dark:border-white/20 dark:text-white;
+  }
+
+  /* Product grid — Responsive layout */
+  .product-grid {
+    @apply grid w-full max-w-full
+      grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5
+      gap-4 sm:gap-6 lg:gap-8
+      items-stretch;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

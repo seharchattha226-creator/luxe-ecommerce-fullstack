@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "name": "Sarah Mitchell",
+    "role": "Creative Director",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80",
+    "rating": 5,
+    "text": "The quality is unmatched. Every piece feels thoughtfully designed — it's become my go-to for premium essentials."
+  },
+  {
+    "id": "t2",
+    "name": "James Chen",
+    "role": "Product Designer",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80",
+    "rating": 5,
+    "text": "Fast shipping, beautiful packaging, and products that exceed expectations. LUXE sets the standard for modern ecommerce."
+  },
+  {
+    "id": "t3",
+    "name": "Elena Rodriguez",
+    "role": "Fashion Editor",
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80",
+    "rating": 5,
+    "text": "Minimal aesthetic, maximum impact. I love how easy it is to find exactly what I need with their intuitive shopping experience."
+  }
+]
